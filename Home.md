@@ -12,7 +12,7 @@ _Summary: This project exhibits the practice of Steganography which deals with c
 ## Completion:
 Message Embedding (Image) - Completed
 
-Message Embedding (Text) - Completed
+Message Embedding (Text) - Partial (bpcc not work for all values)
 
 Message Encryption (Image) - Partial
 
